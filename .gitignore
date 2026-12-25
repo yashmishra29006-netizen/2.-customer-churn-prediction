@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset
+data/
+
+# Model artifacts
+models/*.pkl
+
+# System files
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/
